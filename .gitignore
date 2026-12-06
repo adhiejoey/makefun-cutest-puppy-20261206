@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+kit/
+kit.tar.gz
+output/
+entry.png
